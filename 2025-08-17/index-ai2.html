@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>博客卡片设计</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            500: '#3B82F6',
+                            600: '#2563EB',
+                        }
+                    }
+                    boxShadow: {
+                        'card': '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)',
+                        'card-hover': '0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 min-h-screen flex items-center justify-center p-4">
+<article
+        class="max-w-md w-full bg-white rounded-xl overflow-hidden shadow-card transition-all duration-300 hover:shadow-card-hover">
+    <!-- 卡片头部 -->
+    <header class="p-6">
+        <div class="flex items-center mb-4">
+            <div class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center mr-3 overflow-hidden">
+                <svg class="w-6 h-6 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                     xmlns="http://www.w3.org/2000/svg">
+                    <path clip-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z"
+                          fill-rule="evenodd"></path>
+                </svg>
+            </div>
+            <div>
+                <h3 class="font-medium text-gray-900">体育记者</h3>
+                <p class="text-sm text-gray-500">2025年8月17日</p>
+            </div>
+        </div>
+        <h2 class="text-2xl font-bold text-gray-800 mb-3 hover:text-primary-600 transition-colors cursor-pointer">
+            千年龙舟划进世运赛场</h2>
+    </header>
+
+    <!-- 卡片内容 -->
+    <div class="px-6 pb-5">
+        <p class="text-gray-600 leading-relaxed mb-6 indent-8">
+            千年龙舟，划进世运赛场。在本届世运会，龙舟项目首次作为正式比赛项目亮相，共有来自12个国家和地区的144名运动员参与角逐。
+            印度尼西亚队拿下龙舟世运会历史首金，泰国队在10人座200米比赛中收获一枚金牌。中国队收获两枚银牌。
+        </p>
+        <button class="flex items-center px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700">
+            阅读更多
+            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"
+                      stroke-width="2"></path>
+            </svg>
+        </button>
+    </div>
+
+    <!-- 卡片底部 -->
+    <footer class="px-6 py-4 bg-gray-50 border-t border-gray-100">
+        <div class="flex flex-wrap gap-2">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-blue-100 text-blue-800 hover:bg-blue-200 transition-colors cursor-pointer">
+                    #世运赛场
+                </span>
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-green-100 text-green-800 hover:bg-green-200 transition-colors cursor-pointer">
+                    #龙舟
+                </span>
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-red-100 text-red-800 hover:bg-red-200 transition-colors cursor-pointer">
+                    #中国队
+                </span>
+        </div>
+    </footer>
+</article>
+</body>
+</html>
